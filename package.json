@@ -30,7 +30,9 @@
         "react-native": "*",
         "tamagui": "^1.114.0",
         "@tamagui/core": "^1.114.0",
-        "@tamagui/config": "^1.114.0",
+        "@tamagui/config": "^1.114.0"
+    },
+    "dependencies": {
         "lucide-react-native": "^0.473.0"
     },
     "devDependencies": {
