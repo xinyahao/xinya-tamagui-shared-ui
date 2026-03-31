@@ -7,7 +7,6 @@ export function AppButton(props: AppButtonProps) {
   return (
     <Button
       backgroundColor="$brandPrimary"
-      color="white"
       borderRadius="$6"
       pressStyle={{ opacity: 0.85 }}
       {...props}
