@@ -37,12 +37,11 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "peerDependencies": {
-    "@tamagui/config": ">=1.0.0",
-    "react": ">=18.0.0",
-    "react-dom": ">=18.0.0",
-    "react-native": ">=0.72.0",
-    "react-native-webview": ">=13.0.0",
-    "tamagui": ">=1.0.0"
+    "react": ">=18",
+    "react-native": ">=0.72",
+    "tamagui": "^1.0.0 || ^2.0.0-0",
+    "@tamagui/config": "^1.0.0 || ^2.0.0-0",
+    "react-native-webview": ">=13.0.0"
   },
   "peerDependenciesMeta": {
     "react-dom": {
