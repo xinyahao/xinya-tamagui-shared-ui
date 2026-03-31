@@ -14,6 +14,7 @@ export function EmbeddedCard({
   frameHeight = 480,
   url,
   title,
+  allowedOrigins,
   onMessage,
   injectedJavaScript,
   ...rest
@@ -34,6 +35,7 @@ export function EmbeddedCard({
         <EmbeddedFrame
           url={url}
           title={title}
+          allowedOrigins={allowedOrigins}
           onMessage={onMessage}
           injectedJavaScript={injectedJavaScript}
         />

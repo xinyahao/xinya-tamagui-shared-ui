@@ -11,7 +11,7 @@ import {
 export default function App() {
   return (
     <SharedUIProvider>
-      <YStack f={1} p="$4" gap="$4">
+      <YStack flex={1} padding="$4" gap="$4">
         <InfoCard title="Mobile example">
           <Text>This example renders the embedded content with WebView.</Text>
           <StatusBadge label="ready" />

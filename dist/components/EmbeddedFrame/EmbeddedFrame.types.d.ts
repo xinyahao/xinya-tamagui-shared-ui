@@ -6,6 +6,7 @@ export interface EmbeddedFrameProps {
     url: string;
     title?: string;
     style?: any;
+    allowedOrigins?: string[];
     onMessage?: (message: unknown) => void;
     injectedJavaScript?: string;
 }

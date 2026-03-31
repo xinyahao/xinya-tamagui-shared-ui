@@ -6,12 +6,12 @@ import {
   InfoCard,
   SharedUIProvider,
   StatusBadge,
-} from '../../src'
+} from '../../../src'
 
 export default function App() {
   return (
     <SharedUIProvider>
-      <YStack p="$4" gap="$4" minHeight="100vh">
+      <YStack padding="$4" gap="$4" minHeight="100vh">
         <InfoCard title="Web example">
           <Text>This example renders the embedded content with iframe.</Text>
           <StatusBadge label="ready" />
@@ -20,7 +20,7 @@ export default function App() {
         <EmbeddedCard
           heading="Embedded page"
           url="https://example.com"
-          onMessage={(message) => console.log('iframe message', message)}
+          onMessage={(message: unknown) => console.log('iframe message', message)}
         />
 
         <AppButton onPress={() => alert('clicked')}>Click me</AppButton>

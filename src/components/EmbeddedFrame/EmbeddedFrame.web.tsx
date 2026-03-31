@@ -5,20 +5,40 @@ export function EmbeddedFrame({
   url,
   title = 'embedded-frame',
   style,
+  allowedOrigins,
   onMessage,
 }: EmbeddedFrameProps) {
   const iframeRef = useRef<HTMLIFrameElement | null>(null)
+  const expectedOrigin = useMemo(() => {
+    try {
+      return new URL(url).origin
+    } catch {
+      return null
+    }
+  }, [url])
+  const originAllowList = useMemo(
+    () =>
+      allowedOrigins && allowedOrigins.length > 0
+        ? allowedOrigins
+        : expectedOrigin
+          ? [expectedOrigin]
+          : null,
+    [allowedOrigins, expectedOrigin]
+  )
 
   useEffect(() => {
     if (!onMessage) return
 
     const handler = (event: MessageEvent) => {
+      if (originAllowList && !originAllowList.includes(event.origin)) {
+        return
+      }
       onMessage(event.data)
     }
 
     window.addEventListener('message', handler)
     return () => window.removeEventListener('message', handler)
-  }, [onMessage])
+  }, [onMessage, originAllowList])
 
   const mergedStyle = useMemo<React.CSSProperties>(
     () => ({

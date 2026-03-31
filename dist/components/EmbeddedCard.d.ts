@@ -4,4 +4,4 @@ export interface EmbeddedCardProps extends Omit<EmbeddedFrameProps, 'style'>, YS
     heading?: string;
     frameHeight?: number;
 }
-export declare function EmbeddedCard({ heading, frameHeight, url, title, onMessage, injectedJavaScript, ...rest }: EmbeddedCardProps): import("react/jsx-runtime").JSX.Element;
+export declare function EmbeddedCard({ heading, frameHeight, url, title, allowedOrigins, onMessage, injectedJavaScript, ...rest }: EmbeddedCardProps): import("react/jsx-runtime").JSX.Element;
