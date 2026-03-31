@@ -10,3 +10,4 @@ export interface EmbeddedFrameProps {
   onMessage?: (message: unknown) => void
   injectedJavaScript?: string
 }
+

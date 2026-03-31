@@ -1,5 +1,4 @@
 node_modules
 .dist
 .tamagui
-dist
 .DS_Store

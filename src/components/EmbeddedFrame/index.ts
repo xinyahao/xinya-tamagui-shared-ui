@@ -1,2 +1,2 @@
-export * from './EmbeddedFrame.types'
 export * from './EmbeddedFrame'
+export * from './EmbeddedFrame.types'
