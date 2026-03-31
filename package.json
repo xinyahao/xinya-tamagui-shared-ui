@@ -18,7 +18,7 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/DimensionDev/firefly.mask.social",
+        "url": "https://github.com/xinyahao/xinya-tamagui-shared-ui.git",
         "directory": "packages/rn-ui"
     },
     "publishConfig": {
